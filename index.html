@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título da Página ATUALIZADO --><title>Escolinha de Futebol Arena São José - Lagoa Nova</title>
+    <!-- Carregamento do Tailwind CSS para estilização moderna e responsiva --><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* slate-50 */
+        }
+        
+        /* ESTILO DO CABEÇALHO COM A IMAGEM DE FUNDO DO JOGADOR */
+        .hero-bg {
+            background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), /* Filtro escuro para legibilidade */
+                /* IMAGEM DE FUNDO: detalhe do jogador de futebol */
+                url('https://imgs.search.brave.com/RXa0Phm_fx0DiISqXc4biFgnOG4fvCj7Vhi8UR9W0Y8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvNDY3/Mzc2MzQyL3B0L2Zv/dG8vZGV0YWxoZS1q/b2dhZG9yLWRlLWZ1/dGVib2wuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPUp6Q0hH/UzdFeEQ0ck0ySUhp/NEFaNzVZb1VXcmZH/aWZPM3RmQ1BpeGsz/ZW89');
+            
+            background-size: cover;
+            background-position: center;
+            background-color: #0d9488; /* Cor de segurança */
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho / Seção Hero --><header class="hero-bg text-white shadow-xl">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8 text-center rounded-b-lg">
+            <!-- Título ATUALIZADO --><h1 class="text-5xl md:text-6xl font-extrabold mb-3 text-shadow">
+                Escolinha de Futebol Arena São José
+            </h1>
+            <!-- Frase de destaque ATUALIZADA --><p class="text-xl md:text-2xl font-semibold mb-6">
+                Onde sonhos de atletas iniciantes viram realidade!
+            </p>
+            
+            <!-- Botões de Ação: WhatsApp e Instagram --><div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                
+                <!-- NOVO Botão WhatsApp de Contato Principal --><a href="https://wa.me/558487310194?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20matr%C3%ADcula%20e%20aulas%20na%20Escolinha%20de%20Futebol%20Arena%20S%C3%A3o%20Jos%C3%A9." target="_blank" class="inline-flex items-center justify-center bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-2"><path d="M22 10.5V12a10 10 0 1 1-5.93-9.14"/><path d="M7.5 10H18v9.5L7.5 12V4"/><path d="M16 8V2.5A2.5 2.5 0 0 0 13.5 0H1.5A1.5 1.5 0 0 0 0 1.5V13c0 2.21 1.79 4 4 4h9.5"/></svg>
+                    WhatsApp para Contato
+                </a>
+                
+                <!-- Botão Instagram --><a href="https://www.instagram.com/prof.lourivall/" target="_blank" class="inline-flex items-center justify-center bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 mr-2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    Nosso Instagram
+                </a>
+                
+            </div>
+            
+            <!-- Link para Planos (mantido abaixo, mas com estilo diferente) --><a href="#precos" class="inline-block text-white text-sm mt-4 underline opacity-80 hover:opacity-100 transition duration-300">
+                Ver Planos e Preços
+            </a>
+            
+        </div>
+    </header>
+
+    <!-- Seção Sobre, Localização e Horários --><section id="sobre" class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-bold text-gray-800 text-center mb-10">
+            Venha Treinar Conosco
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <div class="space-y-4">
+                <p class="text-lg text-gray-700">
+                    A Escolinha de Futebol São José está comprometida em ensinamentos dos fundamentos do futebol de iniciantes, respeito e paixão pelo esporte. Nosso foco é no aprimoramento da resistencia, coordenação e disciplina, garantindo que cada aluno alcance seu potencial máximo!
+                </p>
+                
+                <!-- INFORMAÇÃO DE IDADE E GÊNERO ATUALIZADA --><p class="text-lg text-gray-800 font-bold border-l-4 border-teal-500 pl-3 py-1 bg-teal-50/50 rounded">
+                    Recebemos atletas <span class="text-teal-600">iniciantes</span> de <span class="text-teal-600">5 a 14 anos</span>, de gêneros <span class="text-teal-600">masculino e feminino</span>!
+                </p>
+                
+                <p class="text-lg text-gray-700 font-semibold border-l-4 border-indigo-500 pl-3 py-1 bg-indigo-50/50 rounded">
+                    Estamos localizados estrategicamente em <span class="text-indigo-600">Lagoa Nova</span>, prontos para receber atletas de todas as idades.
+                </p>
+                
+                <!-- BLOCO DE IMAGENS --><div class="grid grid-cols-2 gap-4 pt-4">
+                    <img 
+                        src="https://imgs.search.brave.com/w2XYo4DGbO7kRT2aPcSyjPKTFm-O5HvZmETJUnWsROY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zMy5h/bWF6b25hd3MuY29t/L2Jsb2cuZGVudHJv/ZGFoaXN0b3JpYS5j/b20uYnIvd3AtY29u/dGVudC91cGxvYWRz/LzIwMTgvMDYvMjEw/OTI3MTEvZnV0ZWJv/bC0xLTEwMjR4NTc2/LmpwZw" 
+                        alt="Detalhe de uma bola de futebol no campo" 
+                        class="rounded-xl shadow-lg w-full h-auto object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x225/A5B4FC/ffffff?text=Imagem+de+Campo+1'"
+                    >
+                    <img 
+                        src="https://imgs.search.brave.com/ZZIDMcPTce-OHuYfw3dmWI31j5YVYabpaRneGlEp6Tg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTI1/NzgwNjQzOC9wdC9m/b3RvL3N1bW1lci1z/b2NjZXItZm9vdGJh/bGwtY2FtcC1zY2hv/b2wtZm9yLWNoaWxk/cmVuLXRyYWluaW5n/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz15d2pfLUNIRUtN/NlpuTkU1SDVBb0VU/SFVzamFGQWxmSlE2/dkMwRktoY3pzPQ" 
+                        alt="Crianças treinando em um campo de futebol" 
+                        class="rounded-xl shadow-lg w-full h-auto object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x225/A5B4FC/ffffff?text=Imagem+de+Treino+2'"
+                    >
+                </div>
+                <!-- FIM BLOCO DE IMAGENS -->
+            </div>
+            
+            <!-- Bloco de Endereço e Horários E MAPA --><div class="bg-gray-100 p-6 rounded-xl shadow-xl">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-3">Localização e Horários</h3>
+                
+                <p class="text-gray-700 mb-4">
+                    <span class="font-bold text-lg">Endereço:</span> Rua São José, 1815, Lagoa Nova, Natal/RN.
+                </p>
+                
+                <!-- MAPA EMBUTIDO --><div class="mb-5 overflow-hidden rounded-lg shadow-md aspect-w-16 aspect-h-9">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Rua%20S%C3%A3o%20Jos%C3%A9%2C%201815%2C%20Lagoa%20Nova%2C%20Natal%2FRN&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        class="rounded-lg"
+                        title="Localização da Escolinha de Futebol São José"
+                    ></iframe>
+                </div>
+                <!-- FIM MAPA EMBUTIDO --><h4 class="text-xl font-bold text-indigo-700 mb-2">Grade de Treinos</h4>
+                <div class="space-y-2 text-gray-700 text-base">
+                    <p><span class="font-semibold text-teal-600">Manhã:</span> Terças e Quintas - 8:00 às 9:30</p>
+                    <p><span class="font-semibold text-teal-600">Tarde (Terça):</span> 17:00 às 18:30</p>
+                    <p><span class="font-semibold text-teal-600">Tarde (Quinta):</span> 16:30 às 17:30</p>
+                </div>
+                
+                <p class="text-gray-700 mt-4">
+                    <span class="font-bold">WhatsApp Contato:</span> +55 84 8731-0194
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Preços --><section id="precos" class="py-16 px-4 sm:px-6 lg:px-8 bg-indigo-50/70">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-800 text-center mb-12">
+                Nossos Planos de Acesso
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+                <!-- Cartão 1: Taxa de Inscrição (Matrícula) --><div class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-indigo-600 text-center transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold text-indigo-600 mb-2">Taxa de Inscrição</h3>
+                    <p class="text-4xl font-extrabold text-gray-900 mb-4">R$ 130<span class="text-xl font-normal">,00</span></p>
+                    <p class="text-sm text-gray-500 mb-4">Pagamento único para efetivação da matrícula.</p>
+                    <!-- Botão WhatsApp: MATRÍCULA --><a href="https://wa.me/558487310194?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20matr%C3%ADcula%20na%20Escolinha%20de%20Futebol%20Arena%20S%C3%A3o%20Jos%C3%A9." target="_blank" class="block bg-indigo-500 text-white py-2 rounded-lg font-semibold hover:bg-indigo-700">
+                        Matricular Agora
+                    </a>
+                </div>
+
+                <!-- Cartão 2: Mensalidade --><div class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-teal-600 text-center transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold text-teal-600 mb-2">Mensalidade</h3>
+                    <p class="text-4xl font-extrabold text-gray-900 mb-4">R$ 130<span class="text-xl font-normal">,00</span></p>
+                    <p class="text-sm text-gray-500 mb-4">Valor pago mensalmente pelas aulas **após os primeiros 30 dias**.</p>
+                    <!-- Botão WhatsApp: MENSALIDADE --><a href="https://wa.me/558487310194?text=Ol%C3%A1%2C%20tenho%20interesse%20em%20iniciar%20o%20pagamento%20da%20mensalidade%20de%20R%24%20130%2C00%20na%20Escolinha%20de%20Futebol%20Arena%20S%C3%A3o%20Jos%C3%A9." target="_blank" class="block bg-teal-500 text-white py-2 rounded-lg font-semibold hover:bg-teal-700">
+                        Pagar Mensalidade
+                    </a>
+                </div>
+                
+                <!-- Cartão 3: Aula Avulsa --><div class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-yellow-500 text-center transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold text-yellow-600 mb-2">Aula Avulsa</h3>
+                    <p class="text-4xl font-extrabold text-gray-900 mb-4">R$ 40<span class="text-xl font-normal">,00</span></p>
+                    <p class="text-sm text-gray-500 mb-4">Ideal para experimentação ou aulas esporádicas.</p>
+                    <!-- Botão WhatsApp: AULA AVULSA --><a href="https://wa.me/558487310194?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20aula%20avulsa%20experimental%20de%20R%24%2040%2C00%20na%20Escolinha%20de%20Futebol%20Arena%20S%C3%A3o%20Jos%C3%A9." target="_blank" class="block bg-yellow-500 text-gray-900 py-2 rounded-lg font-semibold hover:bg-yellow-600">
+                        Agendar Aula
+                    </a>
+                </div>
+
+                <!-- Cartão 4: Fardamento --><div class="bg-white p-6 rounded-xl shadow-2xl border-t-8 border-red-500 text-center transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold text-red-600 mb-2">Fardamento Oficial</h3>
+                    <p class="text-4xl font-extrabold text-gray-900 mb-4">R$ 150<span class="text-xl font-normal">,00</span></p>
+                    <p class="text-sm text-gray-500 mb-4">Preço fixo do kit (camiseta, calção e meião).</p>
+                    <a href="https://wa.me/558487310194?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20o%20kit%20de%20fardamento%20oficial%20da%20Escolinha%20Arena%20S%C3%A3o%20Jos%C3%A9%20(R%24150%2C00)." target="_blank" class="block bg-red-500 text-white py-2 rounded-lg font-semibold hover:bg-red-700">
+                        Adquirir Fardamento
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-center text-gray-600 mt-12 text-lg">
+                <span class="font-semibold text-teal-600">Importante:</span> A mensalidade de R$ 130,00 começa a ser cobrada após os primeiros 30 dias de treino. O Fardamento é obrigatório e tem preço fixo de R$ 150,00.
+            </p>
+        </div>
+    </section>
+
+    <!-- Rodapé --><footer class="bg-gray-800 text-white py-8 px-4 sm:px-6 lg:px-8 mt-12">
+        <div class="max-w-7xl mx-auto text-center">
+            <!-- Rodapé ATUALIZADO --><p class="text-lg font-semibold mb-2">Escolinha de Futebol Arena São José</p>
+            <p class="text-sm">Localização: Rua São José, 1815, Lagoa Nova, Natal/RN.</p>
+            <p class="text-xs mt-4 opacity-70">
+                Entre em contato pelo WhatsApp: +55 84 8731-0194
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
